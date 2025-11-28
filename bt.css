@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(255, 249, 234);
+    padding: 20px 40px 10px 40px;
+}
+.tieude a{
+    text-decoration: none;
+}
+.tieude h1{
+    font-size: 40px;
+}
+.tieudephu{
+    display: flex;
+    vertical-align: auto;
+    padding-top: 20px;
+}
+.tieudephu p{
+    padding-right: 20px;
+    align-items: center;
+    font-size: 17px;
+    line-height: 40px;
+}
+.noidung a{
+    text-decoration: none;
+    color: black;
+    padding-bottom: 30px;
+}
+.noidung{
+    display: flex;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    border-bottom: 1px solid rgb(228, 215, 215);
+}
+.noidung1 img{
+    width: 620px;
+    padding-bottom: 10px;
+}
+.noidung1{
+    border-right: 1px solid rgb(228, 215, 215);
+    max-width: 44%;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    padding: 0px 20px 0px 0px;
+}
+.noidung1 h3{
+    padding-bottom: 10px;
+    font-weight: lighter;
+    font-size: 36px;
+}
+.noidung1 p{
+    font-size: 21px;
+}
+.noidung2 img{
+    width: 300px;
+}
+.noidung2 h3{
+    padding: 20px 0px;
+}
+.noidung2{
+    padding: 0px 20px;
+    border-right: 1px solid rgb(228, 215, 215);
+}
+.phu1{
+    display: flex;
+    padding: 0px 20px 0px 20px;
+    border-bottom: 1px solid rgb(228, 215, 215);
+    max-width: 81%;
+}
+.phu2{
+    display: flex;
+    padding: 20px 20px 0px 20px;
+    border-bottom: 1px solid rgb(228, 215, 215);
+    max-width: 81%;
+}
+.phu3{
+    display: flex;
+    padding: 20px 20px 0px 20px;
+    border-bottom: 1px solid rgb(228, 215, 215);
+    max-width: 81%;
+}
+.phu4{
+    display: flex;
+    padding: 20px 20px 0px 20px;
+    max-width: 81%;
+}
+.noidung3 img{
+    width: 150px;
+    padding-left: 20px;
+}
+.noidung3{
+    padding-left: 20px;
+}
